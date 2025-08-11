@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Select Primary Key</title>
+</head>
+<body>
+    <h2>Select Primary Key Columns</h2>
+    <form method="post" action="/compare">
+        <input type="hidden" name="file1" value="{{ file1 }}">
+        <input type="hidden" name="file2" value="{{ file2 }}">
+        <p>Select one or more columns whose concatenation will act as the primary key:</p>
+        {% for col in columns %}
+            <input type="checkbox" name="keys" value="{{ col }}"> {{ col }}<br>
+        {% endfor %}
+        <br>
+        <button type="submit">Compare</button>
+    </form>
+</body>
+</html>

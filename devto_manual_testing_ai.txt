@@ -1,0 +1,127 @@
+Manual Testing with AI: Using Playwright MCP for No-Code Testing
+
+Watch the Full Demo
+
+Manual Testing with Playwright MCP – No Code, Just Prompts!
+
+What You'll Discover
+
+In this live demonstration, I show you how to: Navigate to websites automatically using simple natural language prompts, Locate and interact with page elements without writing a single line of code, Test podcast filtering functionality on a real website (my personal site), Generate detailed test reports based on what the AI observes, Create comprehensive test plans in plain English, Execute test plans automatically to verify functionality.
+
+The Magic Behind the Scenes
+
+The entire process happens through VS Code but with no access to source code. Just a prompt file and agent mode using the Playwright MCP server. Here's what makes this approach so powerful:
+
+No Code Required
+
+Pure natural language instructions, just prompt files and chat interactions, perfect for manual testers without coding experience.
+
+Intelligent Test Reporting
+
+The AI automatically generates detailed reports including: test execution steps, results and observations, episode counts and filter validation, performance insights, SEO-friendly URL structure analysis, accessibility considerations.
+
+Smart Recommendations
+
+It doesn't just test – it provides actionable suggestions: visual enhancement ideas (filter highlighting), feature improvements (combining multiple filters), UX enhancements (episode count previews on hover).
+
+Beyond Basic Testing
+
+What makes this approach revolutionary is the comprehensive test planning capability. The AI can: create detailed test cases with expected outcomes, generate test plans covering multiple scenarios, include accessibility testing (keyboard navigation), consider mobile responsiveness, design edge case and error handling tests.
+
+The Future of Manual Testing?
+
+Useful Links
+Install the Playwright MCP
+Playwright MCP
+
+This demonstration raises fascinating questions: Could this be a useful workflow for manual testers? Is this a helpful way to bridge the gap between manual and automated testing? Can AI-powered testing save time while improving quality?
+
+I'd love to hear your thoughts! Watch the full video and let me know: Would this approach work in your testing environment? What manual testing challenges could this solve? How do you see AI changing the testing landscape? Share your experiences in the comments, and don't forget to subscribe for more innovative testing approaches and development tutorials.
+
+Ready to transform your manual testing workflow? Give this innovative approach a try and see how AI can supercharge your testing efficiency without requiring any coding skills!
+
+Check out this Runner H "AI Agent Prompting" Challenge Winner 👀
+
+From culinary assistants to sports analysis tools to hackathon discovery agents, our submissions were full of diverse use cases!
+
+Top comments (0)
+
+Subscribe
+
+Create a feature flag in your IDE in 5 minutes with LaunchDarkly’s MCP server 🏁
+
+More from Debbie O'Brien
+
+Install Playwright MCP Server in VS Code #playwright #mcp #ai #vscode
+Automating Form Submissions with Playwright MCP and a Prompt file #webdev
+Building Your First MCP Server: A Beginners Tutorial #mcp #webdev #ai
+
+How I Built an AI Agent That Writes Personalised Freelance Cover Letters with Runner H
+
+Check out this winning submission to the Runner H "AI Agent Prompting" Challenge. 👀
+
+Read more →
+
+DEV Community Home — A space to discuss and keep up software development and manage your software career
+
+Home
+DEV++
+Podcasts
+Videos
+Tags
+DEV Education Tracks
+DEV Challenges
+DEV Help
+Advertise on DEV
+DEV Showcase
+About
+Contact
+Free Postgres Database
+Software comparisons
+Forem Shop
+Code of Conduct
+Privacy Policy
+Terms of Use
+
+Built on Forem — the open source software that powers DEV and other inclusive communities. Made with love and Ruby on Rails. DEV Community  © 2016 - 2025.
+
+Additional Links
+Forem Logo
+DEV Community Logo
+Future Logo
+Gamers Forem Logo
+Popcorn Movies and TV Logo
+DUMB DEV Community Logo
+Music Forem Logo
+Vibe Coding Forem Logo
+Forem Open Source Core Logo
+Maker Forem Logo
+Design Community Logo
+Dropdown menu
+Code of Conduct
+Privacy Policy
+Terms of Use
+Report abuse
+
+Manual Testing with AI: Using Playwright MCP for No-Code Testing
+
+# playwright #mcp #testing #automation
+Are you ready to use AI in your manual testing workflow? In my latest YouTube video, I explore an exciting new approach to manual testing that requires zero coding skills – using the Playwright MCP (Model Context Protocol) server to automate manual testing with simple prompts.
+
+Watch the Full Demo
+What You'll Discover
+The Magic Behind the Scenes
+Beyond Basic Testing
+The Future of Manual Testing?
+Check out this Runner H "AI Agent Prompting" Challenge Winner 👀
+Top comments (0)
+Create a feature flag in your IDE in 5 minutes with LaunchDarkly’s MCP server 🏁
+How I Built an AI Agent That Writes Personalised Freelance Cover Letters with Runner H
+Additional Links
+Skip to content DEV Community Home   Powered by Search Algolia Log inCreate account  4Add reaction 0Jump to Comments 3SaveBoost Cover image for Manual Testing with AI: Using Playwright MCP for No-Code Testing Debbie O'BrienDebbie O'Brien
+Posted on Jul 18
+
+Image
+
+4
+Manual Testing with AI: Using Playwright MCP for No-Code Testing

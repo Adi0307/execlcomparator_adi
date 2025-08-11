@@ -1,0 +1,3 @@
+<!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.visualstudio.com/docs/copilot/copilot-customization#_use-a-githubcopilotinstructionsmd-file -->
+
+This project is a Python Flask web application called 'Excel Comparator'. It allows users to upload two Excel files, select or define a primary key (by choosing columns or concatenating columns), and compare the files using pandas. The frontend is a simple HTML form for file upload and key selection. TDD is set up with pytest. Please generate code that is modular, testable, and user-friendly.

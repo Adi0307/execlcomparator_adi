@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Excel Comparator</title>
+</head>
+<body>
+    <h1>Excel Comparator</h1>
+    <form method="post" enctype="multipart/form-data">
+        <label>Upload File1:</label>
+        <input type="file" name="file1" accept=".xlsx,.xls" required>
+        <button type="button" onclick="document.getElementsByName('file1')[0].click();">Upload File1</button><br><br>
+        <label>Upload File2:</label>
+        <input type="file" name="file2" accept=".xlsx,.xls" required>
+        <button type="button" onclick="document.getElementsByName('file2')[0].click();">Upload File2</button><br><br>
+        <button type="submit">Upload & Compare</button>
+    </form>
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        <ul>
+        {% for message in messages %}
+          <li>{{ message }}</li>
+        {% endfor %}
+        </ul>
+      {% endif %}
+    {% endwith %}
+</body>
+</html>

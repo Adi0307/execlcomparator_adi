@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Comparison Results</title>
+</head>
+<body>
+    <h2>Comparison Results</h2>
+    <p>Primary Key(s): {{ keys|join(', ') }}</p>
+    <table border="1">
+        <tr>
+            {% for key, value in diff[0].items() %}
+                <th>{{ key }}</th>
+            {% endfor %}
+        </tr>
+        {% for row in diff %}
+        <tr>
+            {% for key, value in row.items() %}
+                <td>{{ value }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/">Compare Again</a>
+</body>
+</html>

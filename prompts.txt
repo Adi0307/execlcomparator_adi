@@ -1,0 +1,10 @@
+# Prompts for Excel Comparator
+# Add prompts below. Each prompt can be converted into a test and then into implementation.
+
+# Example:
+# Prompt: Compare two Excel files and highlight rows that are different based on selected primary key.
+# Prompt: Allow user to select multiple columns to form a composite primary key.
+# Prompt: Show summary of differences (added, removed, changed rows).
+# Prompt: Handle files with different column names gracefully.
+# Prompt: Display error if uploaded files are not valid Excel files.
+Add two bitton Upload File1 and Upload File 2
